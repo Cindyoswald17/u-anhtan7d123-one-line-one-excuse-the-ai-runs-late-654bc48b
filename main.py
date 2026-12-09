@@ -5,3 +5,5 @@ LINE = "Sorry I'm late \u2014 I asked my own chatbot for directions to work and 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(LINE)
+
+print(LINE)
